@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DriveForZ | Premium Transportation</title>
+    <meta
+      name="description"
+      content="DriveForZ offers premium transportation experiences and professional driver opportunities. Book a ride or apply to drive today."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise-overlay"></div>
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <header class="top-nav glass">
+      <a href="#top" class="logo">DriveForZ</a>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#drivers">Drivers</a>
+        <a href="#lead-form" class="button-link">Get Started</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero reveal">
+        <p class="eyebrow">DriveForZ.com</p>
+        <h1>Transportation, reimagined with precision and comfort.</h1>
+        <p class="hero-copy">
+          Sleek black-car service for modern riders and top-tier earning
+          opportunities for professional drivers.
+        </p>
+        <div class="cta-group">
+          <a href="#lead-form" class="btn btn-primary">Book Premium Ride</a>
+          <a href="#driver-form" class="btn btn-secondary">Apply as a Driver</a>
+        </div>
+        <div class="hero-stats">
+          <article>
+            <span>24/7</span>
+            <p>Always-on concierge support</p>
+          </article>
+          <article>
+            <span>4.9★</span>
+            <p>Average customer satisfaction</p>
+          </article>
+          <article>
+            <span>Same-Day</span>
+            <p>Driver application review available</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="services" class="feature-grid reveal">
+        <article class="card glass float">
+          <h2>Executive Airport Transfers</h2>
+          <p>
+            On-time pickups, premium vehicles, and smooth arrivals for travelers
+            who value reliability.
+          </p>
+        </article>
+        <article class="card glass float delay-1">
+          <h2>Corporate Mobility</h2>
+          <p>
+            Scalable transportation programs for teams, clients, and VIP guests
+            with effortless billing.
+          </p>
+        </article>
+        <article class="card glass float delay-2">
+          <h2>Events & Special Occasions</h2>
+          <p>
+            Elevated service for weddings, nights out, and private events where
+            every detail matters.
+          </p>
+        </article>
+      </section>
+
+      <section id="lead-form" class="split reveal">
+        <div>
+          <p class="eyebrow">Ride Requests</p>
+          <h2>Generate your quote in minutes.</h2>
+          <p>
+            Tell us your trip details and our team will send a personalized
+            premium transportation plan.
+          </p>
+        </div>
+        <form class="glass form-card" aria-label="Ride lead form">
+          <label>
+            Full Name
+            <input type="text" name="name" placeholder="Your full name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@email.com" required />
+          </label>
+          <label>
+            Pickup City
+            <input type="text" name="city" placeholder="City or Airport" required />
+          </label>
+          <label>
+            Service Needed
+            <select name="service" required>
+              <option value="" disabled selected>Select a service</option>
+              <option>Airport Transfer</option>
+              <option>Corporate Travel</option>
+              <option>Special Event</option>
+            </select>
+          </label>
+          <button type="submit" class="btn btn-primary">Request My Quote</button>
+        </form>
+      </section>
+
+      <section id="drivers" class="split reverse reveal">
+        <div>
+          <p class="eyebrow">Driver Careers</p>
+          <h2>Drive with a premium brand. Earn with flexibility.</h2>
+          <ul>
+            <li>Keep competitive rates with transparent payouts.</li>
+            <li>Choose your schedule and preferred service areas.</li>
+            <li>Get priority support from dedicated dispatch staff.</li>
+          </ul>
+        </div>
+        <form id="driver-form" class="glass form-card" aria-label="Driver application form">
+          <label>
+            Full Name
+            <input type="text" name="driver-name" placeholder="Your name" required />
+          </label>
+          <label>
+            Phone Number
+            <input type="tel" name="phone" placeholder="(555) 123-4567" required />
+          </label>
+          <label>
+            Vehicle Type
+            <select name="vehicle" required>
+              <option value="" disabled selected>Select vehicle type</option>
+              <option>Sedan</option>
+              <option>SUV</option>
+              <option>Luxury</option>
+              <option>Van</option>
+            </select>
+          </label>
+          <label>
+            Years of Experience
+            <input type="number" name="experience" min="0" max="40" placeholder="3" required />
+          </label>
+          <button type="submit" class="btn btn-primary">Start Driver Application</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> DriveForZ.com — Premium Transportation Solutions.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
